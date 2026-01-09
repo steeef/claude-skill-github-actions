@@ -1,6 +1,7 @@
 ---
 name: "GitHub Actions"
 description: "Detect GitHub repositories, check GitHub Actions status, find workflow runs by commit/branch/PR, download and analyze CI logs, show workflow status and timing. Use when user asks about CI failures, workflow logs, Actions status, pipeline issues, or needs to troubleshoot failed builds."
+model: haiku
 allowed-tools:
   - Bash(gh:*)
   - Bash(git:*)
